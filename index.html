@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spidol Warna - Belajar CSS Colors </title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;gap: 2rem;
+        }
+
+        .container {
+            text-align: center;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-top: 0;
+            font-style: italic;
+        }
+
+        .marker-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+
+        .marker {
+            width: 120px;
+            height: 250px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cap {
+            width: 80px;
+            height: 40px;
+            background-color: white;
+            border: 2px solid #333;
+            border-bottom: none;
+            border-radius: 10px 10px 0 0;
+            z-index: 2;
+        }
+
+        .sleeve {
+            width: 80px;
+            height: 40px;
+            border: 2px solid #333;
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+            background-color: rgba(255, 255, 255, 0.5)
+        }
+
+        .red {
+
+            background: linear-gradient(to bottom,
+                    hsl(0, 100%, 50%),
+                    hsl(0, 100%, 40%),
+                    hsl(0, 100%, 30%));
+        }
+
+
+        .green {
+            background: linear-gradient(to bottom,
+                    hsl(120, 100%, 50%),
+                    hsl(120, 100%, 35%),
+                    hsl(120, 100%, 40%));
+        }
+
+        .blue {
+            background: linear-gradient(to bottom,
+                    hsl(240, 100%, 50%),
+                    hsl(240, 100%, 40%),
+                    hsl(240, 100%, 30%));
+        }
+
+        .color-info {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .color-info h2 {
+            color: #333;
+            margin-top: 0;
+        }
+
+        .color-info ul {
+            padding-left: 20px;
+        }
+
+        .color-info li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .marker-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .marker {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>BELAJAR CSS COLOR</h1>
+        <p class="subtitle">Dengan Set Spidol Warna</p>
+        <div class="marker-container">
+            <div class="marker red">
+                <div class="cap"></div>
+                <div class="sleeve"></div>
+            </div>
+
+            <div class="marker green">
+                <div class="cap"></div>
+                <div class="sleeve"></div>
+            </div>
+
+            <div class="marker blue">
+                <div class="cap"></div>
+                <div class="sleeve"></div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="color-info">
+        <h2>Jenis Warna dalam CSS</h2>
+        <ul>
+            <li><strong>Nama warna:</strong> red, green, blue</li>
+            <li><strong>HEX:</strong> #FF0000, #00FF00, #0000FF</li>
+            <li><strong>RGB:</strong> rgb(255, 0, 0), rgb(0,255,)</li>
+            <li><strong>HSL:</strong>hsl(0,100%, 50%),hsl(120, 100%, 50%),hsl(240,100%, 50%)</li>
+        </ul>
+
+    </div>
+</body>
+
+</html>
